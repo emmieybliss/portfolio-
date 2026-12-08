@@ -378,7 +378,7 @@ export const projects: Project[] = [
     ],
     contributions: ["Product design", "Full-stack development", "Prediction and analytics features"],
     technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
-    screenshot: null,
+    screenshot: "/images/projects/meter-nepa.png",
     accent: "#ca8a04",
     featured: false,
     caseStudy: [
