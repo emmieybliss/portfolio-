@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
 import { BuildingCard, ProjectCard } from "@/components/ProjectCard";
 import { PageHeader } from "@/components/SectionHeading";
-import { inDevelopmentProjects, liveProjects } from "@/content/projects";
+import { inDevelopmentProjects, liveProjects, otherBuilding, spotlightBuilding } from "@/content/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -37,10 +37,20 @@ export default function ProjectsPage() {
             <span className="h-px flex-1 bg-line" aria-hidden />
           </div>
           <div className="grid gap-6">
-            {inDevelopmentProjects.map((p) => (
+            {spotlightBuilding.map((p) => (
               <BuildingCard key={p.slug} project={p} />
             ))}
           </div>
+          {otherBuilding.length > 0 && (
+            <>
+              <h3 className="reveal mt-16 text-sm font-medium text-muted">Also in progress</h3>
+              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {otherBuilding.map((p) => (
+                  <ProjectCard key={p.slug} project={p} />
+                ))}
+              </div>
+            </>
+          )}
         </section>
       )}
       <CtaBand />

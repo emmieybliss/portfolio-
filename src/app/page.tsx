@@ -9,7 +9,7 @@ import { BuildingCard, ProjectCard } from "@/components/ProjectCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Capabilities, SkillGroups } from "@/components/Skills";
 import { profile } from "@/content/profile";
-import { inDevelopmentProjects, liveProjects } from "@/content/projects";
+import { inDevelopmentProjects, liveProjects, otherBuilding, spotlightBuilding } from "@/content/projects";
 import { getArticles } from "@/lib/articles";
 
 export default function HomePage() {
@@ -161,10 +161,25 @@ export default function HomePage() {
             <span className="h-px flex-1 bg-line" aria-hidden />
           </div>
           <div className="grid gap-6">
-            {inDevelopmentProjects.map((p) => (
+            {spotlightBuilding.map((p) => (
               <BuildingCard key={p.slug} project={p} />
             ))}
           </div>
+          {otherBuilding.length > 0 && (
+            <>
+              <h3 className="reveal mt-16 text-sm font-medium text-muted">Also in progress</h3>
+              <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {otherBuilding.slice(0, 3).map((p) => (
+                  <ProjectCard key={p.slug} project={p} />
+                ))}
+              </div>
+              {otherBuilding.length > 3 && (
+                <Link href="/projects" className="reveal mt-8 inline-flex items-center gap-2 text-sm font-medium">
+                  <span className="link-underline">See all {otherBuilding.length} projects in progress</span> <ArrowRight size={15} />
+                </Link>
+              )}
+            </>
+          )}
         </section>
       )}
 

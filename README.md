@@ -85,9 +85,9 @@ All content lives in `src/content/`. Edit, commit and push; the site rebuilds au
 - **Portrait:** put your photo at `public/images/profile/portrait.jpg` (portrait orientation, ~1200×1500), then set `portrait: "/images/profile/portrait.jpg"` in `profile.ts`.
 - **Availability badge:** change `availability.label`, or set `availability.show: false` to hide it.
 - **CV:** put your PDF at `public/cv/emmanuel-oyeleye-cv.pdf`, then set `cv.available: true` in `profile.ts`. The Download CV button then downloads the file directly. To replace it later, just overwrite the PDF.
-- **Projects:** edit `src/content/projects.ts`. Add a project by adding an object (its `slug` becomes the URL). Change `status` between `"live"` and `"in-development"`; in-development projects show in "Currently Building". 
+- **Projects:** edit `src/content/projects.ts`. Add a project by adding an object (its `slug` becomes the URL). Change `status` between `"live"` and `"in-development"`. In-development projects with `featured: true` get the large "Currently Building" card; the rest appear under "Also in progress".
 - **Project screenshots:** add real screenshots to `public/images/projects/` (16:10, e.g. 1600×1000) and set `screenshot: "/images/projects/simvaya.png"`.
-- **Technologies per project:** only fill `technologies` with what you want publicly confirmed. Empty lists are hidden. (AllBioHub and BlissLyng are currently empty: add their stacks when ready.)
+- **Technologies per project:** only fill `technologies` with what you want publicly confirmed. Empty lists are hidden.
 - **Skills:** `src/content/skills.ts`
 - **Experience & education:** `src/content/experience.ts` (add a `period` if you want dates shown).
 - **Articles:** copy `src/content/articles/_template.md` to a new file (e.g. `building-saas-in-africa.md`), fill in the frontmatter, set `draft: false`. Files starting with `_` are never published. The Writing page shows a "coming soon" state until the first article exists.

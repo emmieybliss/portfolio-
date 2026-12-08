@@ -12,7 +12,7 @@ export function ProjectCard({ project, priority = false }: { project: Project; p
       </Link>
       <div className="flex flex-1 flex-col px-3 pb-3 pt-5">
         <div className="flex items-center justify-between gap-3">
-          <p className="text-xs uppercase tracking-[0.14em] text-faint">{project.category}</p>
+          <p className="truncate text-xs uppercase tracking-[0.14em] text-faint">{project.category}</p>
           <StatusBadge status={project.status} />
         </div>
         <h3 className="mt-3 text-xl font-semibold tracking-tight">
@@ -65,14 +65,20 @@ export function BuildingCard({ project }: { project: Project }) {
             <ArrowRight size={15} />
           </Link>
         </div>
-        <ul className="grid gap-2 sm:grid-cols-2">
-          {project.keyAspects.slice(0, 8).map((aspect) => (
-            <li key={aspect} className="flex items-start gap-2.5 rounded-lg border border-line bg-bg px-3.5 py-3 text-sm text-muted">
-              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: project.accent }} aria-hidden />
-              {aspect}
-            </li>
-          ))}
-        </ul>
+        {project.screenshot ? (
+          <Link href={`/projects/${project.slug}`} aria-label={`${project.name} case study`} className="block">
+            <ProjectVisual project={project} />
+          </Link>
+        ) : (
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {project.keyAspects.slice(0, 8).map((aspect) => (
+              <li key={aspect} className="flex items-start gap-2.5 rounded-lg border border-line bg-bg px-3.5 py-3 text-sm text-muted">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: project.accent }} aria-hidden />
+                {aspect}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </article>
   );
