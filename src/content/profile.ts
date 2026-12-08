@@ -26,7 +26,7 @@ export const profile: Profile = {
     linkedin: { label: "LinkedIn", href: "https://www.linkedin.com/in/emmieybliss", handle: "emmieybliss" },
   },
   // Add your photo to /public/images/profile/ and set e.g. "/images/profile/portrait.jpg"
-  portrait: null,
+  portrait: "/images/profile/portrait.jpg",
   availability: {
     show: true,
     label: "Open to conversations & collaborations",
