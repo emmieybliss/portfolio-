@@ -11,7 +11,7 @@ import { liveProjects } from "@/content/projects";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Emmanuel Boluwatife Oyeleye: Nigerian software engineer and founder of BlissNova Technologies and BlissLyng, builder of AllBioHub Media, BlissLyng and Simvaya.",
+    "About Emmanuel Boluwatife Oyeleye: Nigerian software engineer and founder of Optimistsky Technologies Limited and BlissLyng, builder of AllBioHub Media, BlissLyng and Simvaya.",
   alternates: { canonical: "/about" },
 };
 

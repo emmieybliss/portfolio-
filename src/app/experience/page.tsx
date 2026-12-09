@@ -7,7 +7,7 @@ import { profile } from "@/content/profile";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional experience of Emmanuel Boluwatife Oyeleye: Founder & CTO of BlissLyng and BlissNova Technologies, founder of Optimistsky Technologies Limited, and ICT Officer with the Nigeria Police Force since 2018.",
+    "Professional experience of Emmanuel Boluwatife Oyeleye: founder of Optimistsky Technologies Limited (RC 10027103), Founder & CTO of BlissLyng, and ICT Officer with the Nigeria Police Force since 2018.",
   alternates: { canonical: "/experience" },
 };
 

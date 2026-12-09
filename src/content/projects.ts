@@ -536,7 +536,7 @@ export const projects: Project[] = [
     summary:
       "A web-based TikTok video downloader that saves public TikTok videos quickly and without watermarks, with no installation or sign-up.",
     description: [
-      "BlissTikTok Saver is a web-based TikTok video downloader built by BlissNova Technologies.",
+      "BlissTikTok Saver is a web-based TikTok video downloader.",
       "Users paste a TikTok link and download the video without a watermark. There is no software to install and no account to create.",
     ],
     keyAspects: ["Watermark-free downloads", "Paste-and-download flow", "No login or installation", "Mobile-responsive design"],

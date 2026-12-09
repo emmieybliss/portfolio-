@@ -15,13 +15,12 @@ export const siteConfig = {
   name: profile.name,
   title: `${profile.name} | Software Engineer & Founder`,
   description:
-    "Discover the work, projects and professional journey of Emmanuel Boluwatife Oyeleye, a Nigerian software engineer and founder of BlissNova Technologies and BlissLyng, open to international relocation.",
+    "Discover the work, projects and professional journey of Emmanuel Boluwatife Oyeleye, a Nigerian software engineer and founder of Optimistsky Technologies Limited and BlissLyng, open to international relocation.",
   keywords: [
     "Emmanuel Boluwatife Oyeleye",
     "Emmanuel Oyeleye",
     "Software Engineer Nigeria",
     "Software Engineer & Founder",
-    "BlissNova Technologies",
     "Optimistsky Technologies Limited",
     "AllBioHub",
     "BlissLyng",

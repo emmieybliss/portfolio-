@@ -21,23 +21,6 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    organisation: "BlissNova Technologies",
-    position: "Founder & Chief Technology Officer",
-    location: "Ibadan, Nigeria",
-    type: "Software company · SaaS platforms and digital products",
-    period: "Aug 2020 — Present",
-    description:
-      "Founded and lead a software company focused on SaaS platforms, web applications, digital marketplaces and business automation tools, serving creators, businesses and digital entrepreneurs.",
-    responsibilities: [
-      "Full-stack web applications with Laravel and modern JavaScript",
-      "Backend API architecture",
-      "Authentication systems",
-      "Payment integrations",
-      "Database design",
-      "Product development from concept to deployment",
-    ],
-  },
-  {
     organisation: "Optimistsky Technologies Limited",
     position: "Founder & Chief Technology Officer",
     registration: "RC 10027103",

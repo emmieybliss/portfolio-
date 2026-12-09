@@ -9,7 +9,7 @@ export const profile: Profile = {
   shortName: "Emmanuel Oyeleye",
   initials: "EO",
   title: "Software Engineer & Founder",
-  identifier: "Software Engineer & Founder · Founder & CTO, BlissLyng and BlissNova Technologies",
+  identifier: "Software Engineer & Founder · Founder, Optimistsky Technologies Limited",
   email: "emmiebliss05@gmail.com",
   location: {
     city: "Ibadan",
@@ -46,7 +46,7 @@ export const profile: Profile = {
       "Emmanuel Boluwatife Oyeleye is a Nigerian software engineer and founder who designs, builds and launches scalable SaaS platforms, web applications and developer tools.",
     paragraphs: [
       "He works mainly in JavaScript, Python, PHP (Laravel), MySQL, REST APIs and WordPress, is currently deepening his React and TypeScript, and builds with AI-assisted tools such as Claude Code, Cursor and GitHub Copilot. He is most at home in backend engineering: APIs, authentication, payment integrations and database design.",
-      "In 2020 he founded BlissNova Technologies, a software company in Ibadan focused on SaaS platforms, marketplaces and business automation tools, and he is Founder & CTO of BlissLyng, an Africa-focused creator-commerce platform. He is also the founder of Optimistsky Technologies Limited, and has built and launched AllBioHub Media, BlissLyng and Simvaya.",
+      "He is the founder of Optimistsky Technologies Limited (RC 10027103), a Nigerian technology company building SaaS platforms and digital products, and Founder & CTO of BlissLyng, an Africa-focused creator-commerce platform. He has built and launched AllBioHub Media, BlissLyng and Simvaya.",
       "Since 2018 he has also served as an ICT Officer with the Nigeria Police Force, providing technical support, maintaining systems and networks and training staff across departments.",
       "He holds a B.Sc. in Computer Science from the University of Abuja (Second Class Upper, CGPA 3.70/5.00), is available immediately and is open to international relocation and visa sponsorship opportunities.",
     ],
