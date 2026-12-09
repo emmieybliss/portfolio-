@@ -95,6 +95,8 @@ export type EducationItem = {
   discipline: string;
   classification: string;
   cgpa: string;
+  period?: string;
+  summary?: string;
 };
 
 export type Article = {

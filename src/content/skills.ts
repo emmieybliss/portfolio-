@@ -3,10 +3,11 @@ import type { SkillGroup } from "@/lib/types";
 /** Technical skills, grouped by category. No proficiency scores by design. */
 export const skillGroups: SkillGroup[] = [
   { title: "Programming Languages", description: "Core languages I build with.", items: ["JavaScript", "Python", "PHP"] },
-  { title: "Frameworks & Runtime", description: "Server-side foundations.", items: ["Node.js", "Laravel"] },
-  { title: "Database", description: "Data storage and modelling.", items: ["MySQL"] },
-  { title: "Web Technologies", description: "The building blocks of the web.", items: ["HTML", "CSS"] },
-  { title: "Development Tools", description: "Workflow and collaboration.", items: ["Git"] },
+  { title: "Frameworks & Platforms", description: "Server-side and CMS foundations.", items: ["Laravel", "Node.js", "WordPress"] },
+  { title: "Data & APIs", description: "Storage, modelling and integration.", items: ["MySQL", "REST APIs"] },
+  { title: "Web Technologies", description: "The building blocks of the web.", items: ["HTML5", "CSS3"] },
+  { title: "Tools & AI-assisted Development", description: "Workflow, collaboration and AI tooling.", items: ["Git", "GitHub", "VS Code", "Cursor", "Claude Code", "GitHub Copilot"] },
+  { title: "Currently Learning", description: "Actively building with and deepening.", items: ["React", "TypeScript"] },
 ];
 
 export const engineeringCapabilities: string[] = [
@@ -17,6 +18,9 @@ export const engineeringCapabilities: string[] = [
   "SaaS Development",
   "Database Design",
   "Software Architecture",
-  "Digital Product Engineering",
   "Payment Gateway Integration",
+  "Authentication Systems",
+  "Digital Product Engineering",
+  "AI-assisted Development",
+  "Automation",
 ];

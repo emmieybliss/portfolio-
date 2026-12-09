@@ -213,7 +213,7 @@ export default function HomePage() {
 
       {/* EXPERIENCE */}
       <section className="container-page mt-32">
-        <SectionHeading eyebrow="Experience" title="Founder-led product development" />
+        <SectionHeading eyebrow="Experience" title="Building, leading and supporting technology" />
         <div className="mt-12">
           <ExperienceTimeline />
         </div>

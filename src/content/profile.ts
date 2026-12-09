@@ -29,11 +29,11 @@ export const profile: Profile = {
   portrait: "/images/profile/portrait.jpg",
   availability: {
     show: true,
-    label: "Open to conversations & collaborations",
+    label: "Open to opportunities · Available to relocate",
   },
   cv: {
-    // Add your PDF at /public/cv/emmanuel-oyeleye-cv.pdf, then set available: true
-    available: false,
+    // Replace /public/cv/emmanuel-oyeleye-cv.pdf to update the CV. Set available: false to hide the download.
+    available: true,
     file: "/cv/emmanuel-oyeleye-cv.pdf",
     downloadName: "Emmanuel-Oyeleye-CV.pdf",
   },
@@ -46,7 +46,7 @@ export const profile: Profile = {
     intro:
       "Emmanuel Boluwatife Oyeleye is a Nigerian software engineer and technology entrepreneur with 3–5 years of experience in independent software engineering and founder-led digital product development.",
     paragraphs: [
-      "He specialises in building web applications, backend systems, SaaS platforms and digital products using JavaScript, Python, Node.js, PHP and Laravel.",
+      "He specialises in building web applications, backend systems, SaaS platforms and digital products using JavaScript, Python, PHP (Laravel), Node.js, MySQL, REST APIs and WordPress, and leads development end to end, from idea to production.",
       "Beyond software engineering, he is passionate about identifying real-world problems, developing practical technology solutions and transforming innovative ideas into functional digital products.",
       "He is the founder of Optimistsky Technologies Limited, a Nigerian technology company focused on building and growing digital products and technology-driven ventures. Through this entrepreneurial journey he has built and launched AllBioHub Media, BlissLyng and Simvaya.",
     ],
@@ -56,6 +56,8 @@ export const profile: Profile = {
       "API integrations",
       "Digital infrastructure",
       "Product innovation",
+      "AI-assisted software development",
+      "Automation",
       "Scalable solutions for African and international markets",
     ],
     philosophy: ["Continuous learning", "Practical innovation", "Ownership", "Building products that create meaningful value"],

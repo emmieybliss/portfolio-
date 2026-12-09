@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
 import { EducationCard, ExperienceTimeline } from "@/components/Experience";
 import { PageHeader, SectionHeading } from "@/components/SectionHeading";
-import { profile } from "@/content/profile";
 
 export const metadata: Metadata = {
   title: "Experience",
@@ -17,7 +16,7 @@ export default function ExperiencePage() {
       <PageHeader
         eyebrow="Experience"
         title={<>Building and operating <span className="italic text-muted">real products.</span></>}
-        description={`${profile.experienceYears} of founder-led product development and independent software engineering, from idea and architecture to launch and growth.`}
+        description="Founder-led product development and software engineering, from idea and architecture to launch and growth, alongside enterprise ICT support."
       />
       <section className="container-page">
         <ExperienceTimeline />
