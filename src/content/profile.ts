@@ -8,8 +8,8 @@ export const profile: Profile = {
   name: "Emmanuel Boluwatife Oyeleye",
   shortName: "Emmanuel Oyeleye",
   initials: "EO",
-  title: "Software Engineer | Technology Entrepreneur | Product Builder",
-  identifier: "Software Engineer · Technology Entrepreneur · Founder, Optimistsky Technologies Limited",
+  title: "Software Engineer & Founder",
+  identifier: "Software Engineer & Founder · Founder & CTO, BlissLyng and BlissNova Technologies",
   email: "emmiebliss05@gmail.com",
   location: {
     city: "Ibadan",
@@ -25,14 +25,13 @@ export const profile: Profile = {
     github: { label: "GitHub", href: "https://github.com/emmieybliss", handle: "emmieybliss" },
     linkedin: { label: "LinkedIn", href: "https://www.linkedin.com/in/emmieybliss", handle: "emmieybliss" },
   },
-  // Add your photo to /public/images/profile/ and set e.g. "/images/profile/portrait.jpg"
   portrait: "/images/profile/portrait.jpg",
   availability: {
     show: true,
-    label: "Open to opportunities · Available to relocate",
+    label: "Available now · open to international relocation",
   },
   cv: {
-    // Replace /public/cv/emmanuel-oyeleye-cv.pdf to update the CV. Set available: false to hide the download.
+    // Source: cv/cv.html. Re-export it to this PDF after editing.
     available: true,
     file: "/cv/emmanuel-oyeleye-cv.pdf",
     downloadName: "Emmanuel-Oyeleye-CV.pdf",
@@ -40,28 +39,28 @@ export const profile: Profile = {
   hero: {
     heading: ["Building Technology.", "Creating Products.", "Solving Problems."],
     description:
-      "I'm Emmanuel Boluwatife Oyeleye, a software engineer and technology entrepreneur passionate about building digital products, engineering scalable solutions, and turning innovative ideas into reality.",
+      "I'm Emmanuel Boluwatife Oyeleye, a software engineer and founder who designs, builds and launches SaaS platforms, web applications and digital products, from idea to production.",
   },
   bio: {
     intro:
-      "Emmanuel Boluwatife Oyeleye is a Nigerian software engineer and technology entrepreneur with 3–5 years of experience in independent software engineering and founder-led digital product development.",
+      "Emmanuel Boluwatife Oyeleye is a Nigerian software engineer and founder who designs, builds and launches scalable SaaS platforms, web applications and developer tools.",
     paragraphs: [
-      "He specialises in building web applications, backend systems, SaaS platforms and digital products using JavaScript, Python, PHP (Laravel), Node.js, MySQL, REST APIs and WordPress, and leads development end to end, from idea to production.",
-      "Beyond software engineering, he is passionate about identifying real-world problems, developing practical technology solutions and transforming innovative ideas into functional digital products.",
-      "He is the founder of Optimistsky Technologies Limited, a Nigerian technology company focused on building and growing digital products and technology-driven ventures. Through this entrepreneurial journey he has built and launched AllBioHub Media, BlissLyng and Simvaya.",
+      "He works mainly in JavaScript, Python, PHP (Laravel), MySQL, REST APIs and WordPress, is currently deepening his React and TypeScript, and builds with AI-assisted tools such as Claude Code, Cursor and GitHub Copilot. He is most at home in backend engineering: APIs, authentication, payment integrations and database design.",
+      "In 2020 he founded BlissNova Technologies, a software company in Ibadan focused on SaaS platforms, marketplaces and business automation tools, and he is Founder & CTO of BlissLyng, an Africa-focused creator-commerce platform. He is also the founder of Optimistsky Technologies Limited, and has built and launched AllBioHub Media, BlissLyng and Simvaya.",
+      "Since 2018 he has also served as an ICT Officer with the Nigeria Police Force, providing technical support, maintaining systems and networks and training staff across departments.",
+      "He holds a B.Sc. in Computer Science from the University of Abuja (Second Class Upper, CGPA 3.70/5.00), is available immediately and is open to international relocation and visa sponsorship opportunities.",
     ],
     interests: [
-      "Software engineering",
+      "Backend engineering",
       "SaaS development",
-      "API integrations",
-      "Digital infrastructure",
-      "Product innovation",
       "AI-assisted software development",
+      "API integrations",
       "Automation",
+      "Modern product architecture",
       "Scalable solutions for African and international markets",
     ],
     philosophy: ["Continuous learning", "Practical innovation", "Ownership", "Building products that create meaningful value"],
     quote: "Great ideas deserve to become real products.",
   },
-  experienceYears: "3–5 years",
+  experienceYears: "6+ years",
 };

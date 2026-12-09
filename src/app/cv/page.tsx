@@ -6,7 +6,7 @@ import { profile } from "@/content/profile";
 
 export const metadata: Metadata = {
   title: "CV",
-  description: `Download the CV of ${profile.name}, software engineer and technology entrepreneur.`,
+  description: `Download the CV of ${profile.name}, software engineer and founder.`,
   alternates: { canonical: "/cv" },
 };
 

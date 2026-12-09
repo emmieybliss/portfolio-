@@ -2,12 +2,47 @@ import type { EducationItem, ExperienceItem } from "@/lib/types";
 
 export const experience: ExperienceItem[] = [
   {
+    organisation: "BlissLyng",
+    position: "Founder & CTO",
+    location: "Nigeria",
+    type: "Africa-focused SaaS · creator commerce",
+    period: "May 2026 — Present",
+    description:
+      "Built an Africa-focused SaaS platform offering URL shortening, bio pages, creator storefronts, analytics and digital business tools.",
+    responsibilities: [
+      "Backend development in PHP Laravel",
+      "Scalable platform architecture",
+      "Product strategy",
+      "UI/UX planning",
+      "Feature implementation",
+      "Deployment",
+      "Performance and security",
+      "User experience",
+    ],
+  },
+  {
+    organisation: "BlissNova Technologies",
+    position: "Founder & Chief Technology Officer",
+    location: "Ibadan, Nigeria",
+    type: "Software company · SaaS platforms and digital products",
+    period: "Aug 2020 — Present",
+    description:
+      "Founded and lead a software company focused on SaaS platforms, web applications, digital marketplaces and business automation tools, serving creators, businesses and digital entrepreneurs.",
+    responsibilities: [
+      "Full-stack web applications with Laravel and modern JavaScript",
+      "Backend API architecture",
+      "Authentication systems",
+      "Payment integrations",
+      "Database design",
+      "Product development from concept to deployment",
+    ],
+  },
+  {
     organisation: "Optimistsky Technologies Limited",
     position: "Founder & Chief Technology Officer",
     registration: "RC 10027103",
     location: "Nigeria",
     type: "Founder-led product development and independent software engineering",
-    // Add a period (e.g. "2023 — Present") only if you want dates shown.
     description:
       "Founded Optimistsky Technologies Limited to build and grow technology-driven products, software platforms and digital ventures.",
     responsibilities: [
@@ -22,35 +57,20 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    organisation: "BlissLyng",
-    position: "Founder & CTO",
-    location: "Nigeria",
-    type: "Founder-led SaaS product",
-    period: "May 2026 — Present",
-    description:
-      "Built an Africa-focused SaaS platform offering URL shortening, bio pages, creator storefronts, analytics and digital business tools.",
-    responsibilities: [
-      "Backend development in PHP Laravel",
-      "Scalable platform architecture",
-      "Product strategy and UI/UX planning",
-      "Feature implementation and deployment",
-      "Performance, security and UX improvements",
-    ],
-  },
-  {
     organisation: "Nigeria Police Force",
     position: "Information & Communication Technology Officer",
     location: "Nigeria",
-    type: "Employment",
+    type: "Enterprise ICT support",
     period: "Jan 2018 — Present",
     description:
       "Provide enterprise-level technical support across multiple departments and keep ICT infrastructure running reliably.",
     responsibilities: [
       "Enterprise technical support",
-      "Installing and maintaining systems and networks",
-      "Diagnosing software and hardware issues",
-      "Training staff on technology use",
-      "Reliable ICT infrastructure operation",
+      "System installation and configuration",
+      "Network maintenance",
+      "Hardware and software troubleshooting",
+      "Staff technology training",
+      "ICT infrastructure reliability",
     ],
   },
 ];

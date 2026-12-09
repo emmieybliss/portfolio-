@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emmanuel Boluwatife Oyeleye — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  /* Source for public/cv/emmanuel-oyeleye-cv.pdf. Edit, then print to PDF (A4, no margins, background graphics on), e.g. Edge headless --print-to-pdf. */
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #0b1220; --muted: #4a5468; --faint: #8a93a6; --line: #e3e6ec;
+    --accent: #2b5cff; --side: #f3f5f9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { font-family: Inter, system-ui, sans-serif; color: var(--ink); font-size: 9.1pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 64mm 1fr; overflow: hidden; page-break-after: always; position: relative; }
+  .page:last-child { page-break-after: auto; }
+  aside { background: var(--side); padding: 16mm 8mm 14mm 11mm; display: flex; flex-direction: column; gap: 7mm; }
+  main { padding: 16mm 13mm 14mm 10mm; display: flex; flex-direction: column; gap: 6.5mm; }
+  .serif { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+  h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 31pt; line-height: 0.98; letter-spacing: -0.01em; }
+  h1 em { color: var(--accent); }
+  .role { margin-top: 3mm; font-size: 8.4pt; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .photo { width: 100%; aspect-ratio: 4/5; border-radius: 3mm; object-fit: cover; object-position: top; display: block; }
+  h2 { font-size: 7.4pt; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 2.6mm; display: flex; align-items: center; gap: 2.5mm; }
+  main h2::after { content: ""; flex: 1; height: 0.6pt; background: var(--line); }
+  .contact li { list-style: none; margin-bottom: 1.6mm; white-space: nowrap; font-size: 8pt; }
+  .contact .k { display: block; font-size: 6.8pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
+  .contact a { color: var(--ink); text-decoration: none; }
+  .skills h3 { font-size: 7.6pt; font-weight: 600; color: var(--muted); margin: 2.2mm 0 1.2mm; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.2mm; }
+  .chip { background: #fff; border: 0.6pt solid var(--line); border-radius: 10mm; padding: 0.6mm 2.2mm; font-size: 7.6pt; }
+  .chip.l { color: var(--muted); border-style: dashed; }
+  .legend { margin-top: 1.6mm; font-size: 6.8pt; color: var(--faint); }
+  .facts div { display: flex; justify-content: space-between; gap: 3mm; padding: 1.3mm 0; border-bottom: 0.6pt solid var(--line); font-size: 8pt; }
+  .facts div:last-child { border-bottom: 0; }
+  .facts span:first-child { color: var(--muted); }
+  .facts span:last-child { font-weight: 500; text-align: right; }
+  .summary { font-size: 10pt; line-height: 1.55; color: #1c2536; }
+  .summary strong { font-weight: 600; }
+  .job { margin-bottom: 4.2mm; }
+  .job:last-child { margin-bottom: 0; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .job h3 { font-size: 10.6pt; font-weight: 600; letter-spacing: -0.005em; }
+  .job .org { color: var(--accent); font-weight: 500; }
+  .date { font-size: 7.8pt; color: var(--faint); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .job ul { margin-top: 1.4mm; padding-left: 3.6mm; color: #2a3346; }
+  .job li { margin-bottom: 0.7mm; }
+  .job li::marker { color: var(--accent); }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3.4mm 5mm; }
+  .proj { border-top: 0.6pt solid var(--line); padding-top: 2.4mm; }
+  .proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; }
+  .proj h3 { font-size: 9.8pt; font-weight: 600; }
+  .proj .meta { font-size: 7pt; color: var(--faint); margin: 0.4mm 0 1mm; letter-spacing: 0.02em; }
+  .proj p { font-size: 8.2pt; color: #2a3346; line-height: 1.45; }
+  .tag { font-size: 6.4pt; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3mm 1.6mm; border-radius: 10mm; white-space: nowrap; }
+  .tag.live { background: #e6f6ee; color: #0f7a46; }
+  .tag.dev { background: #eef2ff; color: #2b5cff; }
+  .edu h3 { font-size: 10.4pt; font-weight: 600; }
+  .edu .grid { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: start; }
+  .edu p { color: #2a3346; margin-top: 1mm; }
+  .cgpa { text-align: right; }
+  .cgpa .n { font-family: "Instrument Serif", Georgia, serif; font-size: 26pt; line-height: 1; color: var(--accent); }
+  .cgpa .s { font-size: 7pt; color: var(--faint); letter-spacing: 0.1em; text-transform: uppercase; }
+  .runner { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 3mm; border-bottom: 0.6pt solid var(--line); }
+  .runner .name { font-family: "Instrument Serif", Georgia, serif; font-size: 15pt; }
+  .runner .r { font-size: 7.4pt; color: var(--faint); letter-spacing: 0.12em; text-transform: uppercase; }
+  .foot { margin-top: auto; font-size: 7pt; color: var(--faint); display: flex; justify-content: space-between; }
+  .callout { background: var(--side); border-left: 1mm solid var(--accent); border-radius: 0 2mm 2mm 0; padding: 3mm 4mm; font-size: 8.6pt; color: #1c2536; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page">
+  <aside>
+    <img class="photo" src="../public/images/profile/portrait.jpg" alt="">
+    <div class="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><span class="k">Email</span><a href="mailto:emmiebliss05@gmail.com">emmiebliss05@gmail.com</a></li>
+        <li><span class="k">Phone</span>+234 703 575 4519</li>
+        <li><span class="k">Location</span>Ibadan, Oyo State, Nigeria</li>
+        <li><span class="k">Portfolio</span><a href="https://emmanuel-oyeleye.netlify.app">emmanuel-oyeleye.netlify.app</a></li>
+        <li><span class="k">GitHub</span><a href="https://github.com/emmieybliss">github.com/emmieybliss</a></li>
+        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/emmieybliss">linkedin.com/in/emmieybliss</a></li>
+      </ul>
+    </div>
+    <div class="skills">
+      <h2>Skills</h2>
+      <h3>Languages</h3>
+      <div class="chips"><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip l">TypeScript</span></div>
+      <h3>Frameworks &amp; platforms</h3>
+      <div class="chips"><span class="chip">Laravel</span><span class="chip">WordPress</span><span class="chip l">React</span></div>
+      <h3>Web &amp; data</h3>
+      <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">REST APIs</span><span class="chip">MySQL</span><span class="chip">Payment integrations</span></div>
+      <h3>Tools &amp; AI-assisted development</h3>
+      <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Claude Code</span><span class="chip">Cursor</span><span class="chip">GitHub Copilot</span></div>
+      <p class="legend">Solid: advanced &nbsp;·&nbsp; Dashed: currently learning</p>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <h1>Emmanuel Boluwatife<br><em>Oyeleye</em></h1>
+      <p class="role">Software Engineer &amp; Founder</p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">Software engineer and founder who designs, builds and launches <strong>SaaS platforms, web applications and digital products</strong> from idea to production. Strongest in backend engineering with <strong>PHP (Laravel), JavaScript, Python, MySQL and REST APIs</strong>, and an early adopter of AI-assisted development. Founder of products including BlissLyng, Simvaya and AllBioHub. <strong>Open to international relocation and visa sponsorship; available immediately.</strong></p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-head"><h3>Founder &amp; CTO · <span class="org">BlissLyng</span></h3><span class="date">May 2026 — Present</span></div>
+        <ul>
+          <li>Built an Africa-focused SaaS platform for URL shortening, bio pages, creator storefronts, analytics and digital business tools.</li>
+          <li>Developed the backend in PHP Laravel with a scalable architecture.</li>
+          <li>Led product strategy, UI/UX planning, feature implementation and deployment.</li>
+          <li>Continuously improve performance, security and user experience.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><h3>Founder &amp; CTO · <span class="org">BlissNova Technologies</span></h3><span class="date">Aug 2020 — Present</span></div>
+        <ul>
+          <li>Founded and lead a software company in Ibadan focused on SaaS platforms, marketplaces and business automation tools.</li>
+          <li>Design and build scalable full-stack web applications using Laravel and modern JavaScript.</li>
+          <li>Architect backend APIs, authentication systems, payment integrations and database structures.</li>
+          <li>Own product development end to end, from concept to deployment, for creators, businesses and digital entrepreneurs.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><h3>ICT Officer · <span class="org">Nigeria Police Force</span></h3><span class="date">Jan 2018 — Present</span></div>
+        <ul>
+          <li>Provide enterprise-level technical support across multiple departments.</li>
+          <li>Install, configure and maintain computer systems and networks; diagnose and resolve hardware and software issues.</li>
+          <li>Train staff on technology use and troubleshooting, keeping ICT infrastructure reliable.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="edu">
+      <h2>Education</h2>
+      <div class="grid">
+        <div>
+          <h3>B.Sc. Computer Science</h3>
+          <p>University of Abuja, Nigeria &nbsp;·&nbsp; <span class="date">2017 — 2021</span></p>
+          <p>Second Class Upper Division. Software engineering, algorithms, data structures, databases, networks, operating systems and web development.</p>
+        </div>
+        <div class="cgpa"><div class="n">3.70</div><div class="s">CGPA / 5.00</div></div>
+      </div>
+    </section>
+
+    <div class="foot"><span>Emmanuel Boluwatife Oyeleye · CV</span><span>1 / 2</span></div>
+  </main>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <aside>
+    <div class="facts">
+      <h2>At a glance</h2>
+      <div><span>Nationality</span><span>Nigerian</span></div>
+      <div><span>Based in</span><span>Ibadan, Nigeria</span></div>
+      <div><span>Languages</span><span>English (fluent)</span></div>
+      <div><span>Availability</span><span>Immediate</span></div>
+      <div><span>Relocation</span><span>Open, international</span></div>
+      <div><span>Visa sponsorship</span><span>Required</span></div>
+    </div>
+    <div class="skills">
+      <h2>What I do</h2>
+      <div class="chips">
+        <span class="chip">Backend development</span><span class="chip">SaaS products</span><span class="chip">REST API design</span><span class="chip">Third-party API integration</span><span class="chip">Payment gateways</span><span class="chip">Database design</span><span class="chip">Authentication</span><span class="chip">WordPress development</span><span class="chip">Product strategy</span><span class="chip">UI/UX planning</span><span class="chip">Deployment</span>
+      </div>
+    </div>
+    <div class="callout">Screenshots and full case studies of these projects are on my <strong>portfolio</strong> (link under Contact).</div>
+  </aside>
+
+  <main>
+    <div class="runner"><span class="name">Emmanuel Boluwatife Oyeleye</span><span class="r">Selected projects</span></div>
+
+    <section>
+      <h2>Products</h2>
+      <div class="projects">
+        <div class="proj">
+          <div class="proj-head"><h3>BlissLyng</h3><span class="tag live">Live</span></div>
+          <div class="meta">blisslyng.com · Founder &amp; CTO · 2026</div>
+          <p>Creator-commerce platform for Africa: link shortening, bio pages, storefronts, payments and analytics from one dashboard. Laravel backend.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>Simvaya</h3><span class="tag live">Live</span></div>
+          <div class="meta">simvaya.com · Founder</div>
+          <p>Travel eSIM platform: search a destination, compare plans, buy and install an eSIM by QR code and track data usage.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>AllBioHub Media</h3><span class="tag live">Live</span></div>
+          <div class="meta">allbiohub.com · Founder · Feb 2024 — Present</div>
+          <p>Digital media and publishing platform covering technology, startups, business, entertainment and biographies, built for performance and SEO.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>AtlasNigeria</h3><span class="tag dev">Building</span></div>
+          <div class="meta">Founder</div>
+          <p>Discovery and information platform for Nigeria's states, places, people and culture, including Atlas Events for nationwide event discovery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Web apps &amp; tools</h2>
+      <div class="projects">
+        <div class="proj">
+          <div class="proj-head"><h3>BlissTikTok Saver</h3></div>
+          <div class="meta">Sept 2025 — Present</div>
+          <p>Fast, mobile-friendly web tool for saving public TikTok videos without watermarks. No installation or sign-up needed.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>ResumeBliss</h3></div>
+          <div class="meta">Jul 2025 — Present</div>
+          <p>Free ATS-friendly resume builder with live-preview templates, AI bullet points, AI cover letters, resume scoring and a job tracker.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>AfterLogs Value</h3></div>
+          <div class="meta">Jan 2026 — Present</div>
+          <p>Digital asset valuation tool for the AfterLogs marketplace: instant market estimates for websites, social accounts, AdSense accounts and online stores.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>TechPulse Africa</h3><span class="tag dev">Building</span></div>
+          <div class="meta">Dec 2026 · WordPress</div>
+          <p>Technology news and startup publication on a custom WordPress theme, covering African innovation and global tech.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>Meter Nepa</h3><span class="tag dev">Building</span></div>
+          <div class="meta">Next.js · TypeScript</div>
+          <p>Electricity tracker for Nigerian homes: logs meter readings and recharges, and predicts when prepaid units will run out.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h3>VendFam</h3><span class="tag dev">Building</span></div>
+          <div class="meta">Expo · React Native · NestJS</div>
+          <p>Mobile-first business manager for small vendors: orders, payments, stock, customers, expenses and daily profit, all from a phone.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="foot"><span>Emmanuel Boluwatife Oyeleye · CV</span><span>2 / 2</span></div>
+  </main>
+</section>
+
+</body>
+</html>

@@ -50,7 +50,7 @@ const personJsonLd = {
   alternateName: profile.shortName,
   url: siteUrl,
   email: `mailto:${profile.email}`,
-  jobTitle: "Software Engineer & Technology Entrepreneur",
+  jobTitle: "Software Engineer & Founder",
   description: siteConfig.description,
   address: {
     "@type": "PostalAddress",

@@ -11,7 +11,7 @@ import { liveProjects } from "@/content/projects";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Emmanuel Boluwatife Oyeleye: Nigerian software engineer, technology entrepreneur and founder of Optimistsky Technologies Limited, builder of AllBioHub Media, BlissLyng and Simvaya.",
+    "About Emmanuel Boluwatife Oyeleye: Nigerian software engineer and founder of BlissNova Technologies and BlissLyng, builder of AllBioHub Media, BlissLyng and Simvaya.",
   alternates: { canonical: "/about" },
 };
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
             {[
               ["Location", `${profile.location.city}, ${profile.location.region}, ${profile.location.country}`],
               ["Company", `${profile.company.name} (${profile.company.registration})`],
-              ["Experience", `${profile.experienceYears}, independent & founder-led`],
+              ["Experience", `${profile.experienceYears}, founder-led & ICT`],
             ].map(([k, v]) => (
               <div key={k} className="flex flex-col gap-1 px-5 py-4 sm:flex-row sm:justify-between sm:gap-6">
                 <dt className="text-faint">{k}</dt>
