@@ -16,25 +16,37 @@ export function ContactForm() {
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const fd = new FormData(form);
+    const get = (k: string) => String(fd.get(k) ?? "").trim();
+
+    const found: Record<string, string> = {};
+    if (get("name").length < 2) found.name = "Please enter your name.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(get("email"))) found.email = "Please enter a valid email address.";
+    if (get("message").length < 10) found.message = "Please write a short message (at least 10 characters).";
+    if (Object.keys(found).length > 0) {
+      setErrors(found);
+      setStatus({ state: "error", message: "Please check the highlighted fields." });
+      return;
+    }
+
     setStatus({ state: "sending" });
     setErrors({});
     try {
-      const res = await fetch("/api/contact", {
+      // Netlify Forms: the form is registered from public/__forms.html at deploy time,
+      // and each submission is emailed to the address set in Netlify's form notifications.
+      const res = await fetch("/__forms.html", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(fd as unknown as Record<string, string>).toString(),
       });
-      const json = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string; errors?: Record<string, string> };
-      if (res.ok && json.ok) {
+      if (res.ok) {
         setStatus({ state: "success" });
         form.reset();
         return;
       }
-      if (json.errors) setErrors(json.errors);
-      setStatus({ state: "error", message: json.error ?? "Please check the highlighted fields." });
+      setStatus({ state: "error", message: "Your message couldn't be sent right now. Please email me directly at" });
     } catch {
-      setStatus({ state: "error", message: "Network error. Please check your connection and try again." });
+      setStatus({ state: "error", message: "Network error. Please check your connection, or email me directly at" });
     }
   }
 
@@ -61,7 +73,16 @@ export function ContactForm() {
   });
 
   return (
-    <form onSubmit={onSubmit} noValidate className="card relative grid gap-5 p-6 sm:p-8">
+    <form
+      name="contact"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="company_website"
+      onSubmit={onSubmit}
+      noValidate
+      className="card relative grid gap-5 p-6 sm:p-8"
+    >
+      <input type="hidden" name="form-name" value="contact" />
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="contact-name" className="text-sm font-medium">

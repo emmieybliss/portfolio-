@@ -42,7 +42,7 @@ export type Profile = {
   experienceYears: string;
 };
 
-export type ProjectStatus = "live" | "in-development";
+export type ProjectStatus = "live" | "in-development" | "discontinued";
 
 export type CaseStudySection = {
   heading: string;

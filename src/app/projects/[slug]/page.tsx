@@ -47,6 +47,7 @@ export default async function ProjectPage({ params }: Params) {
     ...(project.url ? { url: project.url } : {}),
     creator: { "@type": "Person", name: profile.name, url: absoluteUrl("/") },
     ...(project.status === "in-development" ? { creativeWorkStatus: "In development" } : {}),
+    ...(project.status === "discontinued" ? { creativeWorkStatus: "Discontinued" } : {}),
   };
 
   return (
@@ -75,7 +76,7 @@ export default async function ProjectPage({ params }: Params) {
             </div>
             <div className="bg-elevated p-5">
               <dt className="text-xs uppercase tracking-[0.14em] text-faint">Status</dt>
-              <dd className="mt-2 text-sm font-medium">{project.status === "live" ? "Live" : "Currently in development"}</dd>
+              <dd className="mt-2 text-sm font-medium">{project.status === "live" ? "Live" : project.status === "discontinued" ? "Discontinued" : "Currently in development"}</dd>
             </div>
             <div className="bg-elevated p-5">
               <dt className="text-xs uppercase tracking-[0.14em] text-faint">Website</dt>
@@ -84,6 +85,8 @@ export default async function ProjectPage({ params }: Params) {
                   <a href={project.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-accent">
                     {project.url.replace(/^https?:\/\//, "")} <ArrowUpRight size={13} />
                   </a>
+                ) : project.status === "discontinued" ? (
+                  "No longer online"
                 ) : (
                   "Not yet publicly launched"
                 )}
@@ -133,7 +136,7 @@ export default async function ProjectPage({ params }: Params) {
 
           <aside className="space-y-8 lg:sticky lg:top-24 lg:self-start">
             <div className="reveal">
-              <p className="eyebrow">{project.status === "live" ? "My contribution" : "My role"}</p>
+              <p className="eyebrow">{project.status === "in-development" ? "My role" : "My contribution"}</p>
               <ul className="mt-4 space-y-2.5 text-sm">
                 {project.contributions.map((c) => (
                   <li key={c} className="flex gap-2.5 text-muted">
@@ -144,7 +147,7 @@ export default async function ProjectPage({ params }: Params) {
               </ul>
             </div>
             <div className="reveal">
-              <p className="eyebrow">{project.status === "live" ? "Key aspects" : "Planned capabilities"}</p>
+              <p className="eyebrow">{project.status === "in-development" ? "Planned capabilities" : "Key aspects"}</p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.keyAspects.map((k) => (
                   <li key={k} className="rounded-full border border-line px-3 py-1 text-xs text-muted">

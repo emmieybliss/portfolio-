@@ -29,7 +29,6 @@ src/
     page.tsx                Home
     about/ projects/ projects/[slug]/ experience/ skills/
     writing/ writing/[slug]/ contact/ cv/
-    api/contact/route.ts    Contact form endpoint (Resend)
     layout.tsx              Shell, fonts, theme script, Person JSON-LD
     sitemap.ts robots.ts opengraph-image.tsx icon.svg
     globals.css             Design tokens and base styles
@@ -53,12 +52,13 @@ Copy `.env.example` to `.env.local` for local development, and set the same valu
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
-| `RESEND_API_KEY` | For the contact form | API key from https://resend.com |
-| `CONTACT_TO_EMAIL` | For the contact form | Where messages are delivered (e.g. `emmiebliss05@gmail.com`) |
-| `CONTACT_FROM_EMAIL` | For the contact form | Sender, on a domain verified in Resend, e.g. `Portfolio <hello@yourdomain.com>` |
 | `NEXT_PUBLIC_SITE_URL` | Recommended | Your final public URL (for canonical links and sitemap). On Netlify the site URL is used automatically if unset. |
 
-Until the three contact variables are set, the form tells visitors it isn't configured and points them to your email. Nothing pretends to send.
+## Contact form
+
+The form uses Netlify Forms, so it needs no API keys. `public/__forms.html` registers a form named `contact` at deploy time, and the form in `src/components/ContactForm.tsx` posts to it. If you rename or add fields, change both files.
+
+To get each message by email: Netlify → your project → Project configuration → Notifications → Emails and webhooks → Form submission notifications → Add notification → Email notification, form `contact`, your address. Submissions are also listed under Forms in the Netlify dashboard. Form detection must be enabled (Forms → Enable form detection).
 
 ## Run locally
 

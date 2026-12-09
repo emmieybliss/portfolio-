@@ -34,7 +34,7 @@ export function ProjectCard({ project, priority = false }: { project: Project; p
               rel="noopener noreferrer"
               className="relative z-10 inline-flex items-center gap-1 text-muted transition hover:text-fg"
             >
-              Visit site
+              {project.status === "live" ? "Visit site" : "View demo"}
               <ArrowUpRight size={14} />
             </a>
           )}

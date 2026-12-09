@@ -531,7 +531,7 @@ export const projects: Project[] = [
     tagline: "Save public TikTok videos without watermarks, in seconds.",
     category: "Web Tool · Media",
     status: "live",
-    url: null,
+    url: "https://tiktoksaverapp.netlify.app",
     role: ["Developer"],
     summary:
       "A web-based TikTok video downloader that saves public TikTok videos quickly and without watermarks, with no installation or sign-up.",
@@ -559,7 +559,7 @@ export const projects: Project[] = [
     tagline: "A free, ATS-friendly resume builder. No account, no paywall.",
     category: "Web App · Careers",
     status: "live",
-    url: null,
+    url: "https://resumebliss.netlify.app",
     role: ["Founder", "Developer"],
     summary:
       "An online resume builder for creating, customising and downloading professional, ATS-friendly resumes, with AI suggestions, cover letters and a job tracker.",
@@ -587,7 +587,7 @@ export const projects: Project[] = [
     tagline: "Instant market valuations for websites, social accounts and online stores.",
     category: "Web Tool · Digital Assets",
     status: "live",
-    url: null,
+    url: "https://afterlogsvalue.netlify.app",
     role: ["Developer"],
     summary:
       "A digital asset valuation tool that gives an instant market estimate for websites and blogs, social media accounts, AdSense accounts and e-commerce stores.",
@@ -609,6 +609,94 @@ export const projects: Project[] = [
       { heading: "Timeline", body: ["Running since January 2026."] },
     ],
   },
+  {
+    slug: "milestivo",
+    name: "Milestivo",
+    tagline: "Set goals. Stay accountable. Achieve more.",
+    category: "SaaS · Productivity",
+    status: "in-development",
+    url: null,
+    role: ["Founder", "Full-stack developer"],
+    summary:
+      "A goal accountability and progress management SaaS. People and teams set measurable goals, check in on a schedule and see whether they are ahead, on track or behind, with AI guidance on what to do next.",
+    description: [
+      "Milestivo is a goal accountability and progress management SaaS. Each goal has a start value, a target and a deadline, and regular check-ins show whether you are ahead, on track or behind.",
+      "It combines a core goal engine with reminders, missed check-in tracking, analytics, an AI coach and forecasting, team accountability and an installable PWA.",
+    ],
+    keyAspects: ["Measurable goals with targets and deadlines", "Scheduled check-ins and milestones", "Reminders and missed check-in tracking", "AI reviews, coaching and forecasting", "Team accountability", "Installable PWA with calendar sync"],
+    contributions: ["Product design", "Full-stack development", "AI integration"],
+    technologies: ["Laravel", "PHP", "Vue 3", "TypeScript", "Inertia", "Tailwind CSS", "MySQL"],
+    screenshot: "/images/projects/milestivo.jpg",
+    accent: "#7c3aed",
+    featured: false,
+    caseStudy: [
+      {
+        heading: "The project",
+        body: ["Most goal apps stop at a to-do list. Milestivo is built around measurable progress: it calculates where you should be by now, compares that with your check-ins and tells you plainly whether you are on track."],
+      },
+      {
+        heading: "Built so far",
+        list: ["Foundation: authentication, profiles, design system and marketing site", "Core goal engine: goals, progress calculation, check-ins and milestones", "Multi-provider AI engine: reviews, coach and forecasting", "Accountability, PWA, subscriptions and team features in review"],
+      },
+      { heading: "Status", body: ["Milestivo is in active development and has not launched yet."] },
+    ],
+  },
+  {
+    slug: "sporting-arbitrage",
+    name: "Sporting Arbitrage",
+    tagline: "Football odds analysis that finds arbitrage across Nigerian bookmakers.",
+    category: "SaaS · Sports Analytics",
+    status: "in-development",
+    url: "https://sporting-arbitrage-demo.netlify.app",
+    role: ["Developer"],
+    summary:
+      "Odds-analysis software that compares football prices across Nigerian bookmakers, before kick-off and in play, to surface validated arbitrage opportunities. It is analysis software, not a sportsbook.",
+    description: [
+      "Sporting Arbitrage compares football odds across Nigerian bookmakers to find arbitrage opportunities, where backing every outcome across different bookmakers returns more than the stake.",
+      "Pre-match and live opportunities share one calculation and validation engine that checks freshness, suspensions, provider delay and duplicate feeds before anything is shown. It never takes bets, holds funds or asks for bookmaker logins.",
+    ],
+    keyAspects: ["Pre-match and live arbitrage", "Validation before display", "Fixture and market matching across providers", "Stake calculator", "Dashboard, Telegram and email alerts", "Tiered plans"],
+    contributions: ["Product design", "Full-stack development", "Odds matching and validation logic"],
+    technologies: ["Next.js", "TypeScript"],
+    screenshot: "/images/projects/sporting-arbitrage.jpg",
+    accent: "#16a34a",
+    featured: false,
+    caseStudy: [
+      {
+        heading: "The project",
+        body: ["Arbitrage only works if the prices are real and current. The engine matches fixtures and markets across providers, then validates every leg before an opportunity reaches the dashboard."],
+      },
+      { heading: "Status", body: ["In development. The public demo runs on sample odds: no real money, and nothing you change is saved."] },
+    ],
+  },
+  {
+    slug: "blissdomain",
+    name: "BlissDomain",
+    tagline: "An online aftermarket for buying, selling and investing in domains.",
+    category: "Marketplace · Domains",
+    status: "discontinued",
+    url: null,
+    role: ["Founder"],
+    summary:
+      "A domain aftermarket where people could list, buy and sell domain names and invest in domains as digital assets. The project has been discontinued.",
+    description: [
+      "BlissDomain was an online aftermarket for domain names: a marketplace to list domains for sale, buy premium names and invest in domains as digital assets.",
+      "It was built on a licensed marketplace script, customised and branded as BlissDomain. The project has since been discontinued.",
+    ],
+    keyAspects: ["Domain listings", "Buying and selling", "Domain investing", "Marketplace for digital assets"],
+    contributions: ["Product concept", "Setup, customisation and branding"],
+    technologies: ["PHP", "Laravel"],
+    screenshot: null,
+    accent: "#2563eb",
+    featured: false,
+    caseStudy: [
+      {
+        heading: "The project",
+        body: ["BlissDomain set out to give domain buyers, sellers and investors one place to trade names. It ran on a licensed marketplace script that was customised for the brand."],
+      },
+      { heading: "Status", body: ["Discontinued."] },
+    ],
+  },
 ];
 
 export const liveProjects = projects.filter((p) => p.status === "live");
@@ -616,5 +704,14 @@ export const inDevelopmentProjects = projects.filter((p) => p.status === "in-dev
 /** Highlighted in-development project(s), shown large under "Currently Building". */
 export const spotlightBuilding = inDevelopmentProjects.filter((p) => p.featured);
 /** Other work in progress, shown as a grid. */
-export const otherBuilding = inDevelopmentProjects.filter((p) => !p.featured);
+const buildingOrder = ["milestivo", "sporting-arbitrage"];
+export const otherBuilding = inDevelopmentProjects
+  .filter((p) => !p.featured)
+  .sort((a, b) => {
+    const ia = buildingOrder.indexOf(a.slug);
+    const ib = buildingOrder.indexOf(b.slug);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
+/** Past projects that are no longer running. */
+export const discontinuedProjects = projects.filter((p) => p.status === "discontinued");
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);

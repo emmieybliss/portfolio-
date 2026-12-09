@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
 import { BuildingCard, ProjectCard } from "@/components/ProjectCard";
 import { PageHeader } from "@/components/SectionHeading";
-import { inDevelopmentProjects, liveProjects, otherBuilding, spotlightBuilding } from "@/content/projects";
+import { discontinuedProjects, inDevelopmentProjects, liveProjects, otherBuilding, spotlightBuilding } from "@/content/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -51,6 +51,19 @@ export default function ProjectsPage() {
               </div>
             </>
           )}
+        </section>
+      )}
+      {discontinuedProjects.length > 0 && (
+        <section className="container-page mt-24">
+          <div className="reveal mb-8 flex items-center gap-4">
+            <p className="eyebrow">Past projects</p>
+            <span className="h-px flex-1 bg-line" aria-hidden />
+          </div>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {discontinuedProjects.map((p) => (
+              <ProjectCard key={p.slug} project={p} />
+            ))}
+          </div>
         </section>
       )}
       <CtaBand />
